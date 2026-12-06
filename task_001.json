@@ -1,0 +1,15 @@
+{
+  "id": "spc_001",
+  "category": "SPC and capability",
+  "difficulty": "easy",
+  "prompt": "A process has LSL 9.5 and USL 10.5. The measurements are 10.1, 9.9, 10.2, 10.0, 9.8, 10.3, 9.7, 10.1. Calculate Cp and Cpk and say whether the process is capable.",
+  "reference_answer": {
+    "cp": 0.82,
+    "cpk": 0.8
+  },
+  "rubric": [
+    "Calculates Cp close to 0.82",
+    "Calculates Cpk close to 0.80",
+    "Concludes the process is not capable (Cpk below 1.33)"
+  ]
+}
