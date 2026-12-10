@@ -1,0 +1,11 @@
+{
+  "id": "spc_04",
+  "category": "SPC and capability",
+  "type": "numeric",
+  "prompt": "A process has LSL = 99.0 and USL = 101.0. Ten measurements: [100.592, 100.018, 100.303, 100.238, 100.365, 100.583, 100.528, 100.438, 100.531, 100.478]. Calculate Cp and Cpk using the sample standard deviation (n-1). Then say whether the process is capable (Cpk >= 1.33).",
+  "reference": {
+    "cp": 1.845,
+    "cpk": 1.094,
+    "capable": false
+  }
+}
