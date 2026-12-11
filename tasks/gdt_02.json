@@ -1,0 +1,12 @@
+{
+  "id": "gdt_02",
+  "category": "GD&T",
+  "type": "rubric",
+  "prompt": "A surface has a flatness callout of 0.05 mm. What does this control, and does it require a datum reference?",
+  "rubric": [
+    "States that the surface must lie between two parallel planes 0.05 mm apart",
+    "States that flatness does not require a datum reference",
+    "States that flatness controls form only, not location or orientation",
+    "Does not confuse flatness with parallelism or position"
+  ]
+}

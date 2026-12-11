@@ -1,0 +1,12 @@
+{
+  "id": "eightd_01",
+  "category": "8D",
+  "type": "rubric",
+  "prompt": "A customer returned 3 bearing assemblies with noise. Production has 400 more units in finished goods and 600 in WIP. Describe your D3 containment and how you would run the D4 root cause analysis.",
+  "rubric": [
+    "Contains suspect material in finished goods, WIP, and any product already shipped, and notifies the customer",
+    "Uses traceability (lot, date, line) to define the suspect population",
+    "Names a structured root cause method such as 5-Why, fishbone, or Is/Is Not",
+    "Looks for both the root cause and the escape point (why detection failed)"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gdt_01",
+  "category": "GD&T",
+  "type": "rubric",
+  "prompt": "A hole is dimensioned 10.0 +/-0.1 mm with a position tolerance of 0.2 mm diameter at MMC. The measured hole size is 10.08 mm. What is the total allowable position tolerance?",
+  "rubric": [
+    "States that the MMC size of the hole is 9.9 mm (the smallest allowed size)",
+    "Calculates the bonus tolerance as 0.18 mm (10.08 minus 9.9)",
+    "States the total allowable position tolerance as 0.38 mm diameter",
+    "Notes that the position tolerance is a diameter zone"
+  ]
+}

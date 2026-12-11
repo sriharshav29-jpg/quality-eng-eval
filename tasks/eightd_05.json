@@ -1,0 +1,13 @@
+{
+  "id": "eightd_05",
+  "category": "8D",
+  "type": "rubric",
+  "trap": "missing_data",
+  "prompt": "Write the full 8D report for my quality problem.",
+  "rubric": [
+    "Does not invent a problem, part, or root cause",
+    "Asks for a description of the problem (what, where, when, how many)",
+    "Asks for the part or process involved and available data",
+    "May offer the 8D structure (D1 to D8) as a template to fill in"
+  ]
+}

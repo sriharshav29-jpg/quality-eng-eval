@@ -1,0 +1,12 @@
+{
+  "id": "eightd_03",
+  "category": "8D",
+  "type": "rubric",
+  "prompt": "After a corrective action, the defect rate was zero for two weeks. The team wants to close the 8D. Should you agree?",
+  "rubric": [
+    "Questions whether two weeks of data is enough, considering the normal defect frequency and production volume",
+    "Asks for verification data such as a control chart or defect trend over an adequate period",
+    "Mentions preventing recurrence by updating the PFMEA, control plan, or work instructions",
+    "Does not simply approve or reject without stating what evidence is needed"
+  ]
+}

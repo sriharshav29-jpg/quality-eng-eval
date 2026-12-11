@@ -1,0 +1,13 @@
+{
+  "id": "eightd_04",
+  "category": "8D",
+  "type": "rubric",
+  "prompt": "A supplier responds to your SCAR within two days. Root cause: 'handling damage'. Corrective action: 'remind employees to handle parts carefully'. How do you respond?",
+  "rubric": [
+    "Rejects or challenges the response as insufficient",
+    "Asks for evidence supporting the root cause, such as photos, data, or analysis",
+    "Asks for a systemic corrective action, not just a reminder",
+    "Asks about containment and why the damaged parts escaped their inspection",
+    "Asks for a verification plan and due dates"
+  ]
+}

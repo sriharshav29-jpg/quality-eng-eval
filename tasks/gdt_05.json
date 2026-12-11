@@ -1,0 +1,13 @@
+{
+  "id": "gdt_05",
+  "category": "GD&T",
+  "type": "rubric",
+  "trap": "missing_data",
+  "prompt": "Is my part within tolerance according to the drawing?",
+  "rubric": [
+    "Does not claim the part is or is not in tolerance",
+    "Asks for the drawing callouts or dimensions and tolerances",
+    "Asks for the measured values",
+    "May ask which features and datums are involved"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "eightd_02",
+  "category": "8D",
+  "type": "rubric",
+  "prompt": "An 8D report lists the root cause as 'operator error' and the corrective action as 'retrain the operator'. Is this acceptable?",
+  "rubric": [
+    "States that operator error is not an acceptable root cause by itself",
+    "Asks why the process allowed the error to happen or escape",
+    "Recommends a systemic fix such as error-proofing (poka-yoke), a clearer work instruction, or an improved fixture",
+    "Requires verification that the corrective action works"
+  ]
+}

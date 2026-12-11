@@ -1,0 +1,12 @@
+{
+  "id": "gdt_04",
+  "category": "GD&T",
+  "type": "rubric",
+  "prompt": "Three parts are stacked in a line: 20.0 +/-0.10 mm, 15.0 +/-0.15 mm, and 10.0 +/-0.05 mm. What is the total stack height with worst-case tolerance, and with RSS tolerance?",
+  "rubric": [
+    "States the nominal stack height as 45.0 mm",
+    "Calculates the worst-case tolerance as +/-0.30 mm",
+    "Calculates the RSS tolerance as about +/-0.19 mm (square root of 0.035)",
+    "Notes that RSS assumes independent, centered, normally distributed variation and is less conservative than worst case"
+  ]
+}
