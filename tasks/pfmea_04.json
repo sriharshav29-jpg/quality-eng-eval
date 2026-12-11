@@ -1,0 +1,12 @@
+{
+  "id": "pfmea_04",
+  "category": "PFMEA",
+  "type": "rubric",
+  "prompt": "Failure mode A has Severity 9, Occurrence 2, Detection 7. Failure mode B has Severity 7, Occurrence 6, Detection 3. Which should be addressed first?",
+  "rubric": [
+    "Calculates the RPN as 126 for both failure modes",
+    "States that equal RPNs do not mean equal priority",
+    "Prioritizes failure mode A because of its higher severity",
+    "Still recommends an action plan for failure mode B"
+  ]
+}

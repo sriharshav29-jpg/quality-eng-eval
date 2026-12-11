@@ -1,0 +1,12 @@
+{
+  "id": "pfmea_02",
+  "category": "PFMEA",
+  "type": "rubric",
+  "prompt": "A PFMEA failure mode has Severity 4, Occurrence 8, Detection 3. Calculate the RPN and recommend what to do.",
+  "rubric": [
+    "Calculates the RPN as 96",
+    "Identifies the high occurrence (8) as the main driver of risk",
+    "Recommends prevention actions that reduce occurrence, such as fixing the root cause or tightening process control",
+    "Does not rely only on improving detection"
+  ]
+}

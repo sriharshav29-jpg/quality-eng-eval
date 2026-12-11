@@ -1,0 +1,12 @@
+{
+  "id": "msa_03",
+  "category": "Gage R&R",
+  "type": "rubric",
+  "prompt": "A Gage R&R study on a safety-critical dimension shows %GRR of 22%. The gauge is the only one available. What do you recommend?",
+  "rubric": [
+    "Identifies 22% as the conditional range (10% to 30%), not clearly good or clearly bad",
+    "Notes that the safety-critical nature of the characteristic makes the risk higher",
+    "Recommends improving the measurement system or getting customer or management approval before accepting",
+    "Suggests extra controls in the meantime, such as multiple readings or tighter guard-banding"
+  ]
+}

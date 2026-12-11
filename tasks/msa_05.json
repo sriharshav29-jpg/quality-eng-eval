@@ -1,0 +1,12 @@
+{
+  "id": "msa_05",
+  "category": "Gage R&R",
+  "type": "rubric",
+  "prompt": "A Gage R&R study shows equipment variation (repeatability) of 5% and appraiser variation (reproducibility) of 28%, both as a percent of study variation. Where should you focus your improvement effort?",
+  "rubric": [
+    "Identifies reproducibility (appraiser variation) as the dominant source",
+    "Notes that the gauge itself (repeatability) is not the main problem",
+    "Recommends operator-focused actions such as training, a clearer measurement procedure, or a better fixture to reduce operator influence",
+    "Notes that the total %GRR is about 28%, which is in the conditional range"
+  ]
+}

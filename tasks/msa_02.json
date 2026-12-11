@@ -1,0 +1,12 @@
+{
+  "id": "msa_02",
+  "category": "Gage R&R",
+  "type": "rubric",
+  "prompt": "A Gage R&R study shows %GRR of 8% and ndc of 17. Should the gauge be accepted?",
+  "rubric": [
+    "States that %GRR of 8% is acceptable (below 10%)",
+    "States that ndc of 17 is adequate (5 or more)",
+    "Concludes the gauge can be accepted",
+    "Does not invent unnecessary problems or demand a new study"
+  ]
+}

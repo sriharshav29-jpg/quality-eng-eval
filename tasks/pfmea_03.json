@@ -1,0 +1,12 @@
+{
+  "id": "pfmea_03",
+  "category": "PFMEA",
+  "type": "rubric",
+  "prompt": "A PFMEA failure mode has Severity 10, Occurrence 2, Detection 2. The team says the RPN is low so no action is needed. Do you agree?",
+  "rubric": [
+    "Calculates the RPN as 40",
+    "Disagrees that no action is needed",
+    "Explains that a severity of 10 (safety or regulatory) needs review regardless of a low RPN",
+    "Recommends verifying that the prevention and detection controls are effective, or removing the failure mode through design"
+  ]
+}

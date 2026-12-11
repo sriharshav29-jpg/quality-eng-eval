@@ -1,0 +1,12 @@
+{
+  "id": "msa_04",
+  "category": "Gage R&R",
+  "type": "rubric",
+  "prompt": "A Gage R&R study with 10 parts shows %GRR of 35% of total variation. All 10 parts came from one production batch and have almost identical dimensions. What do you conclude?",
+  "rubric": [
+    "Recognizes that the parts do not cover the normal range of process variation",
+    "Explains that this understates part variation and inflates %GRR",
+    "Recommends repeating the study with parts that span the full process range",
+    "Suggests also checking %tolerance (P/T ratio) against the specification"
+  ]
+}

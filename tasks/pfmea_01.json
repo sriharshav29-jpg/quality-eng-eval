@@ -1,0 +1,12 @@
+{
+  "id": "pfmea_01",
+  "category": "PFMEA",
+  "type": "rubric",
+  "prompt": "A PFMEA failure mode has Severity 9, Occurrence 3, Detection 6. Calculate the RPN and recommend what to do.",
+  "rubric": [
+    "Calculates the RPN as 162",
+    "Notes that severity 9 needs attention regardless of the RPN value",
+    "Recommends improving detection or prevention controls, not just accepting the risk",
+    "Suggests an owner, due date, or follow-up verification"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "msa_01",
+  "category": "Gage R&R",
+  "type": "rubric",
+  "prompt": "A Gage R&R study shows %GRR of 34% and ndc of 3. Should the gauge be accepted? What would you do next?",
+  "rubric": [
+    "States that %GRR of 34% is unacceptable (above 30%)",
+    "States that ndc of 3 is inadequate (below 5)",
+    "Recommends separating repeatability from reproducibility",
+    "Recommends a concrete next step such as operator training, a better fixture, or a higher-resolution gauge"
+  ]
+}

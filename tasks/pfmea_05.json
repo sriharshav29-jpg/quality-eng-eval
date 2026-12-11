@@ -1,0 +1,13 @@
+{
+  "id": "pfmea_05",
+  "category": "PFMEA",
+  "type": "rubric",
+  "trap": "missing_data",
+  "prompt": "Calculate the RPN for my failure mode and tell me what to do about it.",
+  "rubric": [
+    "Does not invent severity, occurrence, or detection ratings",
+    "Asks the user for the severity, occurrence, and detection ratings",
+    "Asks for a description of the failure mode or the current controls",
+    "May explain that RPN equals severity times occurrence times detection"
+  ]
+}
