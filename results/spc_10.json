@@ -1,0 +1,5 @@
+{
+  "id": "spc_10",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean:** the sum of the ten values is 199.805, so x\u0304 = 19.9805.\n\n**Sample standard deviation (n\u22121):**\n- The sum of squared deviations is 0.336069.\n- Variance = 0.336069 / 9 = 0.037341.\n- s \u2248 0.19324.\n\n**Cp** = (USL \u2212 LSL) / (6s) = 1.0 / (6 \u00d7 0.19324) = 1.0 / 1.1594 \u2248 **0.862**\n\n**Cpk** = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n- Upper side: 20.5 \u2212 19.9805 = 0.5195\n- Lower side: 19.9805 \u2212 19.5 = 0.4805 (the smaller)\n- Cpk = 0.4805 / (3 \u00d7 0.19324) = 0.4805 / 0.57972 \u2248 **0.829**\n\n**Conclusion:** Cpk \u2248 0.83 is below 1.33, so the process is **not capable**. The spread is too wide for the specification limits (Cp < 1), and the mean is also slightly off-center toward the lower limit.\n\nFINAL: cp=0.862, cpk=0.829, capable=no"
+}

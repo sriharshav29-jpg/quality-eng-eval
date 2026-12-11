@@ -1,0 +1,5 @@
+{
+  "id": "spc_03",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean:** x\u0304 = 50.374 / 10 = 5.0374\n\n**Sample standard deviation (n\u22121):**\n- The sum of squared deviations is 0.0054804.\n- Variance = 0.0054804 / 9 = 0.00060893.\n- s \u2248 0.02468.\n\n**Cp** = (USL \u2212 LSL) / (6s) = 0.2 / (6 \u00d7 0.02468) \u2248 1.35\n\n**Cpk** = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n- Upper side: (5.1 \u2212 5.0374) / (3 \u00d7 0.02468) = 0.0626 / 0.07403 \u2248 0.846\n- Lower side: (5.0374 \u2212 4.9) / (3 \u00d7 0.02468) = 0.1374 / 0.07403 \u2248 1.856\n- Cpk = 0.846, the smaller of the two.\n\n**Conclusion:** Cp is above 1.33, so the process spread would fit within the limits if it were centered. The mean sits well above the target of 5.0, which pulls Cpk down to about 0.85, below 1.33. The process is **not capable** until it is re-centered.\n\nFINAL: cp=1.35, cpk=0.846, capable=no"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "spc_02",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Summary statistics**\n- Mean = 495.098 / 10 = 49.5098\n- Sum of squared deviations = 0.168664\n- Sample variance (n\u22121 = 9) = 0.0187404, so s \u2248 0.13690\n\n**Capability indices**\n- Cp = (USL \u2212 LSL) / (6s) = 2.0 / (6 \u00d7 0.13690) \u2248 2.43\n- Cpu = (51.0 \u2212 49.5098) / (3s) \u2248 3.63\n- Cpl = (49.5098 \u2212 49.0) / (3s) \u2248 1.24\n- Cpk = min(Cpu, Cpl) \u2248 1.24\n\n**Conclusion**\nCp is high, so the process spread is narrow relative to the tolerance. However, the mean sits closer to the lower spec limit, so Cpk \u2248 1.24 is below 1.33. The process is not capable. Centering it nearer 50.0 would fix this.\n\nFINAL: cp=2.43, cpk=1.24, capable=no"
+}

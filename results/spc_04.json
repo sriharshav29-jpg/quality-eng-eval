@@ -1,0 +1,5 @@
+{
+  "id": "spc_04",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean and standard deviation**\n\n- Sum of the ten measurements = 1004.074, so the mean is x\u0304 = 100.4074.\n- Sum of squared deviations = 0.293680.\n- Sample variance = 0.293680 / 9 = 0.032631, so s = 0.18064.\n\n**Capability indices**\n\n- Cp = (USL \u2212 LSL) / (6s) = 2.0 / (6 \u00d7 0.18064) \u2248 1.845\n- Cpk = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n  - Upper side: (101 \u2212 100.4074) / (3 \u00d7 0.18064) = 0.5926 / 0.54192 \u2248 1.094\n  - Lower side: (100.4074 \u2212 99) / 0.54192 \u2248 2.60\n  - Cpk is the smaller value, \u2248 1.094.\n\n**Conclusion**\n\nCp is high, so the process spread would fit the tolerance comfortably. However, the process is off-center, with the mean sitting closer to the USL. This pulls Cpk down to about 1.09, which is below 1.33. The process is **not capable**.\n\nFINAL: cp=1.845, cpk=1.094, capable=no"
+}

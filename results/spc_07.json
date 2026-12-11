@@ -1,0 +1,5 @@
+{
+  "id": "spc_07",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean:** the ten values sum to 502.879, so x\u0304 = 50.2879.\n\n**Sample standard deviation (n\u22121):** the sum of squared deviations is about 0.26328. Dividing by 9 gives a variance of 0.029253, so s \u2248 0.17104.\n\n**Cp** = (USL \u2212 LSL) / (6s) = 2.0 / (6 \u00d7 0.17104) \u2248 1.949\n\n**Cpk** = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n- Upper side: (51 \u2212 50.2879) / (3 \u00d7 0.17104) = 0.7121 / 0.51311 \u2248 1.388\n- Lower side: (50.2879 \u2212 49) / 0.51311 \u2248 2.51\n- Cpk is the smaller of the two, so Cpk \u2248 1.388.\n\nCpk \u2248 1.388 is at least 1.33, so the process is capable by this criterion. The process is shifted toward the upper spec limit, which is why Cpk is well below Cp.\n\nFINAL: cp=1.949, cpk=1.388, capable=yes"
+}

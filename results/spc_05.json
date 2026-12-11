@@ -1,0 +1,5 @@
+{
+  "id": "spc_05",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean:** the sum of the ten values is 201.095, so x\u0304 = 20.1095.\n\n**Sample standard deviation (n\u22121):**\n- The sum of squared deviations is 0.125683.\n- Variance = 0.125683 / 9 = 0.013965.\n- s \u2248 0.11817.\n\n**Cp** = (USL \u2212 LSL) / (6s) = 1.0 / (6 \u00d7 0.11817) \u2248 1.41\n\n**Cpk** = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n- Upper side: (20.5 \u2212 20.1095) / (3 \u00d7 0.11817) = 0.3905 / 0.35452 \u2248 1.10\n- Lower side: (20.1095 \u2212 19.5) / 0.35452 \u2248 1.72\n- Cpk is the smaller value, \u2248 1.10.\n\n**Conclusion:** Cp is about 1.41, so the process spread would fit the tolerance if it were centered. The mean is shifted toward the upper limit, which pulls Cpk down to about 1.10. That is below 1.33, so the process is **not capable**.\n\nFINAL: cp=1.41, cpk=1.10, capable=no"
+}

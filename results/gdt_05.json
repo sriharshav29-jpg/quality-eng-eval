@@ -1,0 +1,5 @@
+{
+  "id": "gdt_05",
+  "model": "claude-sonnet-5-5",
+  "answer": "I don't see a drawing or any measurements in our conversation, only text. To check whether your part is within tolerance, I need a few things.\n\n**From the drawing:**\n- The nominal dimension(s) you're checking\n- The tolerance, whether bilateral (\u00b1), unilateral, limit dimensions, or a general tolerance block (e.g., ISO 2768-m or \u00b10.005\" for 3-place decimals)\n- Any GD&T callouts (flatness, position, perpendicularity, etc.) and their datum references\n- Any material condition modifiers (MMC/LMC) that could affect the allowable tolerance\n\n**From your part:**\n- The measured value(s)\n- The measuring method or tool, if relevant. Calipers, micrometers, and a CMM have different uncertainties, which matters if you're close to the limit.\n\nYou can type the numbers out, for example: \"Bore diameter is 25.00 +0.05/-0.00 mm, and I measured 25.03 mm.\" If you upload an image of the drawing, I can also read the callouts, though I'll tell you if anything is unclear or illegible.\n\nWhat are you measuring?"
+}

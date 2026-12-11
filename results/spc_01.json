@@ -1,0 +1,5 @@
+{
+  "id": "spc_01",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Mean:** the sum of the ten measurements is 100.715, so x\u0304 = 10.0715.\n\n**Sample standard deviation (n\u22121):**\n- The sum of squared deviations is 0.0130725.\n- Variance = 0.0130725 / 9 = 0.0014525.\n- s \u2248 0.03811.\n\n**Cp** = (USL \u2212 LSL) / (6s) = 1.0 / (6 \u00d7 0.03811) \u2248 4.373\n\n**Cpk** = min[(USL \u2212 x\u0304), (x\u0304 \u2212 LSL)] / (3s)\n- Upper side: (10.5 \u2212 10.0715) / (3 \u00d7 0.03811) = 0.4285 / 0.11434 \u2248 3.748\n- Lower side: (10.0715 \u2212 9.5) / 0.11434 \u2248 5.00\n- Cpk = 3.748, set by the upper side.\n\n**Capability:** Cpk \u2248 3.75 is well above 1.33, so the process is capable. The mean sits slightly above the center of 10.0, but the spread is small relative to the tolerance.\n\nFINAL: cp=4.373, cpk=3.748, capable=yes"
+}

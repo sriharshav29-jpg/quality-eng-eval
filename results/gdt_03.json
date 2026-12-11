@@ -1,0 +1,5 @@
+{
+  "id": "gdt_03",
+  "model": "claude-sonnet-5-5",
+  "answer": "This is an external feature (a pin), so MMC is the largest size: 8.0 + 0.05 = 8.05 mm. Dimension limits are 7.95 to 8.05 mm.\n\n**Bonus tolerance** is the departure from MMC:\n\nBonus = |MMC \u2212 actual size| = 8.05 \u2212 7.97 = 0.08 mm\n\n**Total allowable position tolerance:**\n\nTotal = stated tolerance + bonus = 0.10 + 0.08 = **0.18 mm diameter**\n\nCheck that the measured size is within limits: 7.97 lies between 7.95 and 8.05, so the pin is acceptable on size.\n\nNote that the bonus comes from the pin's departure from MMC (8.05 mm), not from the nominal 8.0 mm. If someone mistakenly used 8.0 as MMC, they would get 0.13 mm, which is incorrect.\n\n**Answer: 0.18 mm diameter total position tolerance** (0.10 stated + 0.08 bonus). The pin's axis must lie within a 0.18 mm diameter zone at its actual size of 7.97 mm."
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "spc_01",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_02",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_03",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_04",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_05",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_06",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_07",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_08",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_09",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  },
+  {
+    "id": "spc_10",
+    "cp_ok": true,
+    "cpk_ok": true,
+    "verdict_ok": true
+  }
+]

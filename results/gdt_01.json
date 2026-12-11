@@ -1,0 +1,5 @@
+{
+  "id": "gdt_01",
+  "model": "claude-sonnet-5-5",
+  "answer": "**Total allowable position tolerance = 0.38 mm diameter**\n\nFor a hole, MMC is the smallest size. With a size of 10.0 \u00b1 0.1 mm, the limits are 9.9 to 10.1 mm, so MMC = 9.9 mm.\n\nThe measured hole is 10.08 mm, which is within the size limits. Its departure from MMC is:\n\n10.08 \u2212 9.90 = 0.18 mm\n\nAt MMC the position tolerance is 0.2 mm. The bonus tolerance equals the departure from MMC, so:\n\nTotal position tolerance = 0.2 + 0.18 = **0.38 mm diameter**"
+}
