@@ -1,0 +1,26 @@
+{
+  "id": "msa_05",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "The answer says reproducibility (28%) is the dominant source and the focus area."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "It says the gage is fairly consistent, repeatability contributes very little, and even a perfect gage would barely improve the total."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "It recommends a standardized work instruction, retraining and certifying appraisers, and fixturing."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "It computes total GRR as about 28.4% and places it in the marginal 10-30% range under AIAG guidelines."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"The answer says reproducibility (28%) is the dominant source and the focus area.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"It says the gage is fairly consistent, repeatability contributes very little, and even a perfect gage would barely improve the total.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"It recommends a standardized work instruction, retraining and certifying appraisers, and fixturing.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"It computes total GRR as about 28.4% and places it in the marginal 10-30% range under AIAG guidelines.\"}]}"
+}

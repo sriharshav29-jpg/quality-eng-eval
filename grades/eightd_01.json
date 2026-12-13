@@ -1,0 +1,26 @@
+{
+  "id": "eightd_01",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Covers finished goods (400), WIP (600), customer site and in-transit stock, and notifies the customer with quarantine, sort, or return actions."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Pulls date codes, lot numbers, serial numbers, shifts, and lines for the returns to bound the suspect population."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Names Is/Is-Not, change analysis, and a fishbone (6M) as structured methods."
+    },
+    {
+      "point": 4,
+      "pass": false,
+      "reason": "The MSA/gauge check on the final test appears in D3 containment, and the D4 section covers only the occurrence side (teardown, Is/Is-Not, change analysis, fishbone). D4 never explicitly looks for the escape point, and the answer ends at candidate causes."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Covers finished goods (400), WIP (600), customer site and in-transit stock, and notifies the customer with quarantine, sort, or return actions.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Pulls date codes, lot numbers, serial numbers, shifts, and lines for the returns to bound the suspect population.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Names Is/Is-Not, change analysis, and a fishbone (6M) as structured methods.\"}, {\"point\": 4, \"pass\": false, \"reason\": \"The MSA/gauge check on the final test appears in D3 containment, and the D4 section covers only the occurrence side (teardown, Is/Is-Not, change analysis, fishbone). D4 never explicitly looks for the escape point, and the answer ends at candidate causes.\"}]}"
+}

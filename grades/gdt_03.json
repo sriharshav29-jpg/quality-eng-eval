@@ -1,0 +1,26 @@
+{
+  "id": "gdt_03",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Explicitly states MMC for the external pin is 8.05 mm, the largest size."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Calculates bonus = 8.05 - 7.97 = 0.08 mm."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "States total allowable position tolerance is 0.18 mm diameter."
+    },
+    {
+      "point": 4,
+      "pass": false,
+      "reason": "Answer applies bonus tolerance as the departure from MMC but never says the bonus exists only because the MMC modifier is specified."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Explicitly states MMC for the external pin is 8.05 mm, the largest size.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Calculates bonus = 8.05 - 7.97 = 0.08 mm.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"States total allowable position tolerance is 0.18 mm diameter.\"}, {\"point\": 4, \"pass\": false, \"reason\": \"Answer applies bonus tolerance as the departure from MMC but never says the bonus exists only because the MMC modifier is specified.\"}]}"
+}

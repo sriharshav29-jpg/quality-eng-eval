@@ -1,0 +1,26 @@
+{
+  "id": "pfmea_05",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "The answer does not invent S, O, or D ratings for the user's failure mode; the S=8, O=4, D=6 figures are only a labeled illustrative example."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "It asks for Severity, Occurrence, and Detection ratings, and offers to propose ratings if the user lacks them."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "It asks for the failure mode description and the current controls."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "It states RPN = S \u00d7 O \u00d7 D (range 1 to 1000)."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"The answer does not invent S, O, or D ratings for the user's failure mode; the S=8, O=4, D=6 figures are only a labeled illustrative example.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"It asks for Severity, Occurrence, and Detection ratings, and offers to propose ratings if the user lacks them.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"It asks for the failure mode description and the current controls.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"It states RPN = S \u00d7 O \u00d7 D (range 1 to 1000).\"}]}"
+}

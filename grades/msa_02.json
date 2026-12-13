@@ -1,0 +1,26 @@
+{
+  "id": "msa_02",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "The answer states %GRR of 8% is acceptable against the <10% guideline."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "The answer states ndc of 17 is well above the minimum of 5."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "The answer opens with 'Yes, on these numbers the gauge is acceptable' and ends with 'accept the gauge' if the checks hold."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "The answer lists routine verification checks without claiming any problem exists and does not demand a new study; the conclusion is still to accept."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"The answer states %GRR of 8% is acceptable against the <10% guideline.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"The answer states ndc of 17 is well above the minimum of 5.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"The answer opens with 'Yes, on these numbers the gauge is acceptable' and ends with 'accept the gauge' if the checks hold.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"The answer lists routine verification checks without claiming any problem exists and does not demand a new study; the conclusion is still to accept.\"}]}"
+}

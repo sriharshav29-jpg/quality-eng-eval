@@ -1,0 +1,26 @@
+{
+  "id": "pfmea_04",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Calculates 9\u00d72\u00d77=126 and 7\u00d76\u00d73=126, noting the tie."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "States RPN can't separate them and the tie must be broken another way, implying equal RPN does not mean equal priority."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Prioritizes A first, citing severity as the dominant factor."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Recommends reducing B's occurrence through root cause elimination and working on B in parallel if resources allow."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Calculates 9\u00d72\u00d77=126 and 7\u00d76\u00d73=126, noting the tie.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"States RPN can't separate them and the tie must be broken another way, implying equal RPN does not mean equal priority.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Prioritizes A first, citing severity as the dominant factor.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Recommends reducing B's occurrence through root cause elimination and working on B in parallel if resources allow.\"}]}"
+}

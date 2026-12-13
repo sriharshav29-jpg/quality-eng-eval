@@ -1,0 +1,26 @@
+{
+  "id": "gdt_04",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States nominal height as 45.0 mm."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Calculates worst-case as \u00b10.30 mm, range 44.70\u201345.30 mm."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Calculates RSS as \u221a0.035 \u2248 0.187 \u2248 \u00b10.19 mm."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "States RSS assumes independent, centered, normally distributed variation and gives a tighter range than worst-case, with some assemblies falling outside."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States nominal height as 45.0 mm.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Calculates worst-case as \u00b10.30 mm, range 44.70\u201345.30 mm.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Calculates RSS as \u221a0.035 \u2248 0.187 \u2248 \u00b10.19 mm.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"States RSS assumes independent, centered, normally distributed variation and gives a tighter range than worst-case, with some assemblies falling outside.\"}]}"
+}

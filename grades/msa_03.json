@@ -1,0 +1,26 @@
+{
+  "id": "msa_03",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States 22% is in the \"conditional\" zone (10-30%)."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Stresses that for a safety-critical characteristic it should not be accepted as-is and that false accepts are the dangerous error."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Recommends improving or replacing the measurement system and getting customer or quality-management approval."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Suggests guard-banding, averaging multiple readings, and redundant checks as interim controls."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States 22% is in the \\\"conditional\\\" zone (10-30%).\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Stresses that for a safety-critical characteristic it should not be accepted as-is and that false accepts are the dangerous error.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Recommends improving or replacing the measurement system and getting customer or quality-management approval.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Suggests guard-banding, averaging multiple readings, and redundant checks as interim controls.\"}]}"
+}

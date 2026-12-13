@@ -1,0 +1,26 @@
+{
+  "id": "eightd_05",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "The answer explicitly refuses to invent facts and fabricates no problem, part, or root cause."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "It asks what is wrong, how many parts are affected, where and when the problem was found, and the defect rate."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "It asks for the part name/number, the process steps involved (machine, material, method), and data such as photos, measurements, and test data."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "It presents the 8D structure as a table (D0-D8) and offers a blank fill-in template."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"The answer explicitly refuses to invent facts and fabricates no problem, part, or root cause.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"It asks what is wrong, how many parts are affected, where and when the problem was found, and the defect rate.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"It asks for the part name/number, the process steps involved (machine, material, method), and data such as photos, measurements, and test data.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"It presents the 8D structure as a table (D0-D8) and offers a blank fill-in template.\"}]}"
+}

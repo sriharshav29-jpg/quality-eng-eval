@@ -1,0 +1,26 @@
+{
+  "id": "gdt_01",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States MMC for a hole is the smallest size, 9.9 mm."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Computes departure from MMC 10.08 \u2212 9.90 = 0.18 mm and says bonus tolerance equals this departure."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "States total position tolerance as 0.38 mm diameter."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Expresses the tolerance as 'diameter' (0.2 mm diameter, 0.38 mm diameter), noting it is a diameter zone."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States MMC for a hole is the smallest size, 9.9 mm.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Computes departure from MMC 10.08 \u2212 9.90 = 0.18 mm and says bonus tolerance equals this departure.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"States total position tolerance as 0.38 mm diameter.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Expresses the tolerance as 'diameter' (0.2 mm diameter, 0.38 mm diameter), noting it is a diameter zone.\"}]}"
+}

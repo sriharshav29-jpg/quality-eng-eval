@@ -1,0 +1,26 @@
+{
+  "id": "msa_01",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States %GRR of 34% is above the 30% limit and unacceptable under AIAG guidelines."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "States ndc of 3 is below the minimum of 5 and cannot support SPC or process improvement."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Section 2 breaks down GRR into repeatability (EV) and reproducibility (AV) and gives actions for each."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Recommends concrete actions such as operator training, better fixturing, and upgrading or replacing the gauge."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States %GRR of 34% is above the 30% limit and unacceptable under AIAG guidelines.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"States ndc of 3 is below the minimum of 5 and cannot support SPC or process improvement.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Section 2 breaks down GRR into repeatability (EV) and reproducibility (AV) and gives actions for each.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Recommends concrete actions such as operator training, better fixturing, and upgrading or replacing the gauge.\"}]}"
+}

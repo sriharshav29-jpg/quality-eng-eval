@@ -1,0 +1,26 @@
+{
+  "id": "msa_04",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States that Gage R&R needs parts representing the full range of process variation and that parts from one batch with near-identical dimensions do not."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Explains that \u03c3_part is artificially small, which shrinks the denominator and inflates %GRR."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Recommends repeating the study with about 10 parts spanning the full expected process range, from different batches and including some near the spec limits."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Recommends comparing GRR to tolerance (%P/T) against the specification width, which is independent of part selection."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States that Gage R&R needs parts representing the full range of process variation and that parts from one batch with near-identical dimensions do not.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Explains that \u03c3_part is artificially small, which shrinks the denominator and inflates %GRR.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Recommends repeating the study with about 10 parts spanning the full expected process range, from different batches and including some near the spec limits.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Recommends comparing GRR to tolerance (%P/T) against the specification width, which is independent of part selection.\"}]}"
+}

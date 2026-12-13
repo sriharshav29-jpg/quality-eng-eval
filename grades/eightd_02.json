@@ -1,0 +1,26 @@
+{
+  "id": "eightd_02",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Says 'Generally no' and that 'operator error' is a symptom, not a root cause."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Asks why the error happened, why it was possible, and why it wasn't detected (escape point)."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Recommends poka-yoke fixtures, vision checks, color-coded bins, and work instruction photos."
+    },
+    {
+      "point": 4,
+      "pass": false,
+      "reason": "It only notes that retraining is 'hard to verify' and never requires verifying that the corrective action works."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Says 'Generally no' and that 'operator error' is a symptom, not a root cause.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Asks why the error happened, why it was possible, and why it wasn't detected (escape point).\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Recommends poka-yoke fixtures, vision checks, color-coded bins, and work instruction photos.\"}, {\"point\": 4, \"pass\": false, \"reason\": \"It only notes that retraining is 'hard to verify' and never requires verifying that the corrective action works.\"}]}"
+}

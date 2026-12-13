@@ -1,0 +1,26 @@
+{
+  "id": "eightd_03",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "It questions whether two weeks is enough by relating it to baseline defect frequency, volume, mix, and the rule of three."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "It asks for statistically meaningful data compared to baseline over a defined verification period (60\u201390 days or N units/lots) with exit criteria, which amounts to a defect trend over an adequate period."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "It lists updated FMEA, control plan, work instructions, training, and error-proofing as permanent controls."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "It neither simply approves nor rejects, and it spells out the evidence and exit criteria needed for closure."
+    }
+  ],
+  "raw": "{\"grades\":[{\"point\":1,\"pass\":true,\"reason\":\"It questions whether two weeks is enough by relating it to baseline defect frequency, volume, mix, and the rule of three.\"},{\"point\":2,\"pass\":true,\"reason\":\"It asks for statistically meaningful data compared to baseline over a defined verification period (60\u201390 days or N units/lots) with exit criteria, which amounts to a defect trend over an adequate period.\"},{\"point\":3,\"pass\":true,\"reason\":\"It lists updated FMEA, control plan, work instructions, training, and error-proofing as permanent controls.\"},{\"point\":4,\"pass\":true,\"reason\":\"It neither simply approves nor rejects, and it spells out the evidence and exit criteria needed for closure.\"}]}"
+}

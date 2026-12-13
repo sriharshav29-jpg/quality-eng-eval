@@ -1,0 +1,26 @@
+{
+  "id": "pfmea_02",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "States RPN = 4 \u00d7 8 \u00d7 3 = 96."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Explicitly says Occurrence (8) is 'the real problem' and focuses on reducing it."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Recommends root cause analysis, poka-yoke, Cpk checks, and tightening process parameters to reduce occurrence."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Focuses on reducing occurrence and only says to keep existing detection controls, not rely on improving detection."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"States RPN = 4 \u00d7 8 \u00d7 3 = 96.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Explicitly says Occurrence (8) is 'the real problem' and focuses on reducing it.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Recommends root cause analysis, poka-yoke, Cpk checks, and tightening process parameters to reduce occurrence.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Focuses on reducing occurrence and only says to keep existing detection controls, not rely on improving detection.\"}]}"
+}

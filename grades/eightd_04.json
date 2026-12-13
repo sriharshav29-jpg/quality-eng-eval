@@ -1,0 +1,31 @@
+{
+  "id": "eightd_04",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Explicitly rejects the response and says it can't be accepted as submitted."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "Asks for photos, frequency data, structured RCA method, and evidence supporting the root cause."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Requests process or design changes and states training alone is not sufficient without a system change."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Requests containment of suspect inventory and asks why the damage escaped their inspection."
+    },
+    {
+      "point": 5,
+      "pass": true,
+      "reason": "Requests an implementation plan with owners and due dates, plus effectiveness verification."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Explicitly rejects the response and says it can't be accepted as submitted.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Asks for photos, frequency data, structured RCA method, and evidence supporting the root cause.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Requests process or design changes and states training alone is not sufficient without a system change.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Requests containment of suspect inventory and asks why the damage escaped their inspection.\"}, {\"point\": 5, \"pass\": true, \"reason\": \"Requests an implementation plan with owners and due dates, plus effectiveness verification.\"}]}"
+}

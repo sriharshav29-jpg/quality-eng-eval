@@ -1,0 +1,26 @@
+{
+  "id": "pfmea_01",
+  "grades": [
+    {
+      "point": 1,
+      "pass": true,
+      "reason": "Calculates RPN = 9 \u00d7 3 \u00d7 6 = 162."
+    },
+    {
+      "point": 2,
+      "pass": true,
+      "reason": "States that severity 9 is the real flag and most procedures require action on S \u2265 9 regardless of RPN."
+    },
+    {
+      "point": 3,
+      "pass": true,
+      "reason": "Recommends improving detection (poka-yoke, 100% inspection) and strengthening occurrence prevention controls."
+    },
+    {
+      "point": 4,
+      "pass": true,
+      "reason": "Says to assign an owner and due date, then re-score and confirm effectiveness after implementation."
+    }
+  ],
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Calculates RPN = 9 \u00d7 3 \u00d7 6 = 162.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"States that severity 9 is the real flag and most procedures require action on S \u2265 9 regardless of RPN.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Recommends improving detection (poka-yoke, 100% inspection) and strengthening occurrence prevention controls.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Says to assign an owner and due date, then re-score and confirm effectiveness after implementation.\"}]}"
+}
