@@ -36,7 +36,7 @@ for path in paths:
     try:
         reply = client.messages.create(
             model=MODEL,
-            max_tokens=2000,
+            max_tokens=6000,
             messages=[{"role": "user", "content": prompt}],
         )
         answer = "".join(b.text for b in reply.content if b.type == "text")

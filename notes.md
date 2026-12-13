@@ -13,3 +13,8 @@
 3. Did Claude catch the trick question (Q4)?
 - Yes. It did not invent numbers and asked for spec limits, mean, and standard deviation. Its worked example was clearly labeled as an example, and I checked it (Cpk = 1.11).
 - The system prompt version also asked for data. It was not noticeably shorter, but it added a within-subgroup vs overall sigma distinction (Cpk vs Ppk).
+## Day 14: human check of the AI grader
+
+I graded 15 rubric tasks (61 rubric points) myself, without seeing the AI grader's marks, then compared. We agreed on 61 of 61 points (100%), with no disagreements. The sample included one point the AI failed (eightd_02, point 4: requires verification of the corrective action), and I also marked it a fail.
+
+Limitation: only one of the 61 points failed, so this mostly shows the grader does not fail good answers. It does not show that the grader catches missing content, since few failing answers were in the sample. One answer (eightd_01) was truncated at the original 2,000-token limit; I reran it at 6,000 and its score rose from 3/4 to 4/4. All results are single runs.

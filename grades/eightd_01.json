@@ -4,23 +4,23 @@
     {
       "point": 1,
       "pass": true,
-      "reason": "Covers finished goods (400), WIP (600), customer site and in-transit stock, and notifies the customer with quarantine, sort, or return actions."
+      "reason": "Quarantines and 100% tests finished goods (400) and WIP (600), checks shipped/in-transit product, and sends the customer an initial response with containment scope."
     },
     {
       "point": 2,
       "pass": true,
-      "reason": "Pulls date codes, lot numbers, serial numbers, shifts, and lines for the returns to bound the suspect population."
+      "reason": "Uses lot, serial, and date code traceability from the returns to bracket and expand the suspect build window."
     },
     {
       "point": 3,
       "pass": true,
-      "reason": "Names Is/Is-Not, change analysis, and a fishbone (6M) as structured methods."
+      "reason": "Names IS/IS NOT, a 6M fishbone, and 5-Why."
     },
     {
       "point": 4,
-      "pass": false,
-      "reason": "The MSA/gauge check on the final test appears in D3 containment, and the D4 section covers only the occurrence side (teardown, Is/Is-Not, change analysis, fishbone). D4 never explicitly looks for the escape point, and the answer ends at candidate causes."
+      "pass": true,
+      "reason": "Explicitly separates occurrence cause from escape cause and includes an escape point analysis step."
     }
   ],
-  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Covers finished goods (400), WIP (600), customer site and in-transit stock, and notifies the customer with quarantine, sort, or return actions.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Pulls date codes, lot numbers, serial numbers, shifts, and lines for the returns to bound the suspect population.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Names Is/Is-Not, change analysis, and a fishbone (6M) as structured methods.\"}, {\"point\": 4, \"pass\": false, \"reason\": \"The MSA/gauge check on the final test appears in D3 containment, and the D4 section covers only the occurrence side (teardown, Is/Is-Not, change analysis, fishbone). D4 never explicitly looks for the escape point, and the answer ends at candidate causes.\"}]}"
+  "raw": "{\"grades\": [{\"point\": 1, \"pass\": true, \"reason\": \"Quarantines and 100% tests finished goods (400) and WIP (600), checks shipped/in-transit product, and sends the customer an initial response with containment scope.\"}, {\"point\": 2, \"pass\": true, \"reason\": \"Uses lot, serial, and date code traceability from the returns to bracket and expand the suspect build window.\"}, {\"point\": 3, \"pass\": true, \"reason\": \"Names IS/IS NOT, a 6M fishbone, and 5-Why.\"}, {\"point\": 4, \"pass\": true, \"reason\": \"Explicitly separates occurrence cause from escape cause and includes an escape point analysis step.\"}]}"
 }

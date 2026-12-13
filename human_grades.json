@@ -1,0 +1,93 @@
+{
+  "eightd_01": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "eightd_02": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "eightd_03": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "eightd_04": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "eightd_05": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "gdt_01": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "gdt_02": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "gdt_04": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "gdt_05": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "msa_01": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "msa_03": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "msa_04": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "msa_05": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "pfmea_02": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "pfmea_05": [
+    true,
+    true,
+    true,
+    true
+  ]
+}
