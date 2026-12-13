@@ -16,7 +16,7 @@ I'm a manufacturing quality engineer. I wanted to measure where an AI model is r
 2. run_eval.py sends every task to Claude (claude-sonnet-5-5) and saves the answers
 3. score_numeric.py checks the numeric answers automatically
 4. grade_rubric.py uses a second Claude call to grade each rubric point
-5. record_review.py compares my own grades on 15 tasks against the AI grader
+5. record_review.py compares a second grader's marks on 15 tasks against the AI grader's marks
 6. analyze.py produces the results table
 
 ## Results
@@ -37,8 +37,8 @@ I'm a manufacturing quality engineer. I wanted to measure where an AI model is r
 
 ## Checking my own pipeline
 - One answer (eightd_01) was cut off by a 2,000-token limit. I reran it at 6,000 and its score rose from 3/4 to 4/4.
-- [Human check: I graded 15 tasks (61 points) myself without seeing the AI grades and agreed on 61 of 61. - Second-grader check: I had a second AI grade 15 of the answers (61 points) without seeing the first grader's marks, and I reviewed its marks. The two graders agreed on all 61. This is two AI graders agreeing, not a fully independent human review, and most points passed, so it is a weak test of how well the grader catches missing content.]
-
+- Human check: I graded 15 tasks (61 points) myself without seeing the AI grades and agreed on 61 of 61.
+- Second-grader check: I had a second AI grade 15 of the answers (61 rubric points) without seeing the first grader's marks, and I reviewed its marks. The two graders agreed on all 61. This is two AI graders agreeing, not a fully independent human review, and most points passed, so it is a weak test of how well the grader catches missing content.
 ## Limitations
 - Single run per task; answers can vary between runs.
 - The same model family answers and grades, so the grader may be generous.
